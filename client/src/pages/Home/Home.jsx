@@ -33,7 +33,19 @@ const featuredJobs = [
         posted: '5 days ago',
         description: 'Seeking a talented UI/UX designer to create engaging user experiences.',
         skills: ['Figma', 'Adobe XD', 'User Research'],
-    }
+    },
+      {
+    id: 3,
+    title: 'Backend Developer',
+    company: 'Vertex Solutions',
+    location: 'Islamabad, Pakistan',
+    type: 'Full-time',
+    salary: 'PKR 100k – 150k',
+    posted: 'Posted 1 day ago',
+    description:
+      'Develop reliable APIs, manage databases, and build the systems powering modern applications.',
+    skills: ['Node.js', 'Express', 'MongoDB'],
+  },
 ]
 
 function Home() {
