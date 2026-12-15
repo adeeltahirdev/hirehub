@@ -1,0 +1,235 @@
+
+.companies-page {
+  min-height: 80vh;
+  background: #F6F3ED;
+  padding: 60px 24px 80px;
+}
+
+.companies-page__intro,
+.companies-page__directory {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.companies-page__intro {
+  padding: 30px 0 60px;
+}
+
+.companies-page__intro h1 {
+  max-width: 650px;
+  color: #202C39;
+  font-size: 42px;
+}
+
+.companies-page__intro p {
+  color: #686868;
+  line-height: 1.7;
+}
+
+.companies-page__intro input {
+  width: 100%;
+  max-width: 520px;
+  padding: 15px;
+  margin-top: 20px;
+  border: 1px solid #D8CDBB;
+}
+
+.companies-page__heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.companies-page__heading h2 {
+  color: #202C39;
+}
+
+.companies-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.company-card {
+  background: #FFFFFF;
+  border: 1px solid #E8E2D8;
+  padding: 28px;
+}
+
+.company-card__header,
+.company-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-card__initial {
+  width: 48px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  background: #E9EFEA;
+  color: #557B68;
+  font-size: 21px;
+  font-weight: 700;
+}
+
+.company-card__industry {
+  color: #557B68;
+  font-size: 12px;
+}
+
+.company-card h3 {
+  color: #202C39;
+  margin-bottom: 6px;
+}
+
+.company-card__location,
+.company-card__description {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.company-card__description {
+  min-height: 70px;
+}
+
+.company-card__footer {
+  border-top: 1px solid #E8E2D8;
+  padding-top: 18px;
+  margin-top: 20px;
+}
+
+.company-card__footer span {
+  color: #557B68;
+  font-size: 13px;
+}
+
+.company-card__footer button {
+  background: none;
+  border: none;
+  color: #202C39;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.companies-page__empty {
+  padding: 40px 0;
+  color: #777;
+}
+
+
+.companies-page__intro {
+  padding: 48px 0 72px;
+  border-bottom: 1px solid #D8CDBB;
+}
+
+.companies-page__eyebrow {
+  color: #557B68;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.companies-page__intro h1 {
+  max-width: 680px;
+  color: #202C39;
+  font-size: 48px;
+  line-height: 1.15;
+  letter-spacing: -1.5px;
+  margin: 0 0 20px;
+}
+
+.companies-page__intro > p:not(.companies-page__eyebrow) {
+  max-width: 570px;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.companies-page__intro input {
+  box-sizing: border-box;
+  margin-top: 28px;
+  background: #FFFFFF;
+  outline: none;
+  font-size: 14px;
+}
+
+.companies-page__intro input:focus {
+  border-color: #557B68;
+}
+
+
+.companies-page__directory {
+  padding-top: 55px;
+}
+
+.companies-page__heading {
+  margin-bottom: 32px;
+}
+
+.companies-page__heading p {
+  color: #557B68;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  margin-bottom: 10px;
+}
+
+.companies-page__heading h2 {
+  font-size: 28px;
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+
+.companies-page__heading > span {
+  color: #777;
+  font-size: 14px;
+}
+
+
+.company-card {
+  padding: 30px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.company-card:hover {
+  border-color: #557B68;
+  transform: translateY(-3px);
+}
+
+.company-card__initial {
+  flex-shrink: 0;
+  border-radius: 2px;
+}
+
+.company-card__industry {
+  background: #F0EEE8;
+  padding: 7px 10px;
+}
+
+.company-card h3 {
+  font-size: 21px;
+  margin: 22px 0 6px;
+}
+
+.company-card__location {
+  margin-top: 0;
+}
+
+.company-card__description {
+  margin-top: 18px;
+  min-height: 72px;
+}
+
+.company-card__footer button {
+  padding: 8px 0;
+  transition: color 0.2s ease;
+}
+
+.company-card__footer button:hover {
+  color: #557B68;
+}
