@@ -1,0 +1,171 @@
+
+.company-details {
+  min-height: 80vh;
+  background: #F6F3ED;
+  padding: 48px 24px 80px;
+}
+
+.company-details__container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+.company-details__back {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: #557B68;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.company-details__header,
+.company-details__about {
+  background: #FFFFFF;
+  border: 1px solid #E8E2D8;
+  padding: 36px;
+  margin-bottom: 24px;
+}
+
+.company-details__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.company-details__identity {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+}
+
+.company-details__initial {
+  width: 76px;
+  height: 76px;
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  background: #E9EFEA;
+  color: #557B68;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.company-details__identity p {
+  color: #557B68;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 0 8px;
+}
+
+.company-details__identity h1 {
+  color: #202C39;
+  font-size: 32px;
+  margin: 0 0 8px;
+}
+
+.company-details__identity div > span {
+  color: #777;
+  font-size: 14px;
+}
+
+.company-details__positions {
+  text-align: right;
+  flex-shrink: 0;
+}
+
+.company-details__positions strong,
+.company-details__positions span {
+  display: block;
+}
+
+.company-details__positions strong {
+  color: #202C39;
+  font-size: 30px;
+}
+
+.company-details__positions span {
+  color: #777;
+  font-size: 13px;
+}
+
+.company-details__about h2,
+.company-details__jobs-heading h2 {
+  color: #202C39;
+  font-size: 24px;
+  margin: 0 0 16px;
+}
+
+.company-details__about > p {
+  color: #686868;
+  font-size: 15px;
+  line-height: 1.8;
+  max-width: 750px;
+}
+
+.company-details__info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 60px;
+  border-top: 1px solid #E8E2D8;
+  padding-top: 24px;
+  margin-top: 28px;
+}
+
+.company-details__info span,
+.company-details__info strong {
+  display: block;
+}
+
+.company-details__info span {
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.company-details__info strong {
+  color: #202C39;
+  font-size: 14px;
+}
+
+.company-details__jobs {
+  padding-top: 30px;
+}
+
+.company-details__jobs-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 28px;
+}
+
+.company-details__jobs-heading p {
+  color: #557B68;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+  margin: 0 0 10px;
+}
+
+.company-details__jobs-heading h2 {
+  margin: 0;
+}
+
+.company-details__jobs-heading > span {
+  color: #777;
+  font-size: 14px;
+}
+
+.company-details__jobs-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.company-details__empty {
+  background: #FFFFFF;
+  border: 1px solid #E8E2D8;
+  padding: 36px;
+  color: #777;
+}

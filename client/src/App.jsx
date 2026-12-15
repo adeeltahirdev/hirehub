@@ -8,6 +8,7 @@ import Home from './pages/Home/Home';
 import Jobs from './pages/Jobs/Jobs';
 import JobDetails from './pages/JobDetails/JobDetails';
 import Companies from './pages/Companies/Companies';
+import CompanyDetails from './pages/CompanyDetails/CompanyDetails';
 
 function App() {
   return (
@@ -19,6 +20,7 @@ function App() {
         <Route path="/jobs" element={<Jobs />} />
         <Route path="/jobs/:id" element={<JobDetails />} />
         <Route path="/companies" element={<Companies />} />
+        <Route path="/companies/:id" element={<CompanyDetails />} />
       </Routes>
 
       <Footer />

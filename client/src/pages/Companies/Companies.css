@@ -225,11 +225,13 @@
   min-height: 72px;
 }
 
-.company-card__footer button {
+.company-card__explore {
   padding: 8px 0;
+  text-decoration: none;
+  color: #557B68;
   transition: color 0.2s ease;
 }
 
-.company-card__footer button:hover {
-  color: #557B68;
+.company-card__explore:hover {
+  color: #456653;
 }

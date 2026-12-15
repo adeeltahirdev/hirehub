@@ -1,6 +1,7 @@
 
 import { useState } from 'react';
 import { companies } from '../../data/companies';
+import { Link } from 'react-router-dom';
 
 import './Companies.css';
 
@@ -78,9 +79,9 @@ function Companies() {
                     {company.openPositions} open positions
                   </span>
 
-                  <button type="button">
+                  <Link to={`/companies/${company.id}`} className="company-card__explore">
                     Explore company ↗
-                  </button>
+                  </Link>
                 </div>
               </article>
             ))}
