@@ -1,0 +1,144 @@
+
+.about-page {
+  background: #F6F3ED;
+  color: #202C39;
+  padding: 0 24px 80px;
+}
+
+.about-hero {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 100px 0;
+  border-bottom: 1px solid #D8CDBB;
+}
+
+.about-eyebrow,
+.about-story__label p,
+.about-values__heading p,
+.about-cta > p {
+  color: #557B68;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.about-hero h1 {
+  font-size: 64px;
+  line-height: 1.1;
+  letter-spacing: -2px;
+  margin: 24px 0;
+}
+
+.about-hero > p:last-child {
+  max-width: 620px;
+  color: #686868;
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.about-story {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 90px 0;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 80px;
+  border-bottom: 1px solid #D8CDBB;
+}
+
+.about-story__label span {
+  color: #999;
+  font-size: 12px;
+}
+
+.about-story__content h2 {
+  max-width: 620px;
+  font-size: 36px;
+  line-height: 1.3;
+  margin: 0 0 28px;
+}
+
+.about-story__content p {
+  color: #686868;
+  font-size: 15px;
+  line-height: 1.9;
+  margin-bottom: 18px;
+}
+
+.about-values {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 90px 0;
+}
+
+.about-values__heading h2 {
+  font-size: 36px;
+  margin: 16px 0 40px;
+}
+
+.about-values__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.about-values__grid article {
+  padding: 28px 0;
+  border-top: 2px solid #D8CDBB;
+}
+
+.about-values__grid article span {
+  color: #557B68;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.about-values__grid h3 {
+  font-size: 21px;
+  margin: 24px 0 12px;
+}
+
+.about-values__grid p {
+  color: #686868;
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.about-cta {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 60px;
+  background: #202C39;
+  color: #FFFFFF;
+}
+
+.about-cta > p {
+  color: #A8C0AE;
+}
+
+.about-cta h2 {
+  max-width: 600px;
+  font-size: 38px;
+  margin: 20px 0 30px;
+}
+
+.about-cta div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.about-cta a {
+  display: inline-block;
+  padding: 13px 20px;
+  background: #557B68;
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.about-cta a:last-child {
+  background: transparent;
+  border: 1px solid #A8B1B8;
+}
