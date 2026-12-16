@@ -1,0 +1,152 @@
+
+.register-page {
+  min-height: 75vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #FFFFFF;
+}
+
+.register-panel {
+  width: 100%;
+  max-width: 520px;
+  margin: auto;
+  padding: 55px 32px;
+  box-sizing: border-box;
+}
+
+.register-panel__intro > p {
+  color: #557B68;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.register-panel__intro h1 {
+  color: #202C39;
+  font-size: 34px;
+  margin: 18px 0 10px;
+}
+
+.register-panel__intro > span {
+  color: #777;
+  font-size: 14px;
+}
+
+.register-role {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: 30px 0;
+}
+
+.register-role button {
+  padding: 13px 8px;
+  background: #F6F3ED;
+  border: 1px solid #D8CDBB;
+  color: #686868;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.register-role button.active {
+  background: #E9EFEA;
+  border-color: #557B68;
+  color: #557B68;
+  font-weight: 700;
+}
+
+.register-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.register-form__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.register-form label {
+  display: block;
+  color: #202C39;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.register-form input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #D8CDBB;
+  outline: none;
+  font-size: 14px;
+}
+
+.register-form input:focus {
+  border-color: #557B68;
+}
+
+.register-form__submit {
+  padding: 15px;
+  background: #557B68;
+  color: #FFFFFF;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-form__submit:hover {
+  background: #456653;
+}
+
+.register-form__login {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+}
+
+.register-form__login a {
+  color: #557B68;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.register-aside {
+  background: #202C39;
+  color: #FFFFFF;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.register-aside > span {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.register-aside div {
+  max-width: 430px;
+  margin: auto;
+}
+
+.register-aside div > p:first-child {
+  color: #A8C0AE;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.register-aside h2 {
+  font-size: 40px;
+  line-height: 1.2;
+}
+
+.register-aside div > p:last-child {
+  color: #C2C8CC;
+  font-size: 15px;
+  line-height: 1.8;
+}
