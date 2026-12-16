@@ -1,0 +1,149 @@
+
+.login-page {
+  min-height: 75vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #FFFFFF;
+}
+
+.login-panel {
+  max-width: 480px;
+  width: 100%;
+  margin: auto;
+  padding: 70px 32px;
+  box-sizing: border-box;
+}
+
+.login-panel__intro > p {
+  color: #557B68;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.login-panel__intro h1 {
+  color: #202C39;
+  font-size: 36px;
+  margin: 18px 0 12px;
+}
+
+.login-panel__intro > span {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.login-form {
+  margin-top: 36px;
+}
+
+.login-form__field {
+  margin-bottom: 22px;
+}
+
+.login-form__field label {
+  display: block;
+  color: #202C39;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 9px;
+}
+
+.login-form__field input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #D8CDBB;
+  font-size: 14px;
+  outline: none;
+}
+
+.login-form__field input:focus {
+  border-color: #557B68;
+}
+
+.login-form__password-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-form__password-label a,
+.login-form__register a {
+  color: #557B68;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.login-form__remember {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #686868;
+  font-size: 13px;
+  margin: 8px 0 24px;
+}
+
+.login-form button {
+  width: 100%;
+  padding: 15px;
+  background: #557B68;
+  color: #FFFFFF;
+  border: none;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-form button:hover {
+  background: #456653;
+}
+
+.login-form__register {
+  text-align: center;
+  color: #777;
+  font-size: 13px;
+  margin-top: 26px;
+}
+
+.login-aside {
+  background: #202C39;
+  color: #FFFFFF;
+  padding: 50px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.login-aside > span {
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.login-aside > span::first-letter {
+  color: #A8C0AE;
+}
+
+.login-aside div {
+  max-width: 430px;
+  margin: auto;
+}
+
+.login-aside div > p:first-child {
+  color: #A8C0AE;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.login-aside h2 {
+  font-size: 42px;
+  line-height: 1.2;
+}
+
+.login-aside div > p:last-child {
+  color: #C2C8CC;
+  font-size: 15px;
+  line-height: 1.8;
+}

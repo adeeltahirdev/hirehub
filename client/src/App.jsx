@@ -11,6 +11,7 @@ import Companies from './pages/Companies/Companies';
 import CompanyDetails from './pages/CompanyDetails/CompanyDetails';
 import About from './pages/About/About';
 import Contact from './pages/Contact/Contact';
+import Login from './pages/Auth/Login/Login';
 
 function App() {
   return (
@@ -25,6 +26,7 @@ function App() {
         <Route path="/companies/:id" element={<CompanyDetails />} />
         <Route path="/about" element={<About />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/login" element={<Login />} />
       </Routes>
 
       <Footer />
