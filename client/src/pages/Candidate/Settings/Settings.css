@@ -1,0 +1,262 @@
+
+.candidate-settings {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.settings-header {
+  margin-bottom: 30px;
+}
+
+.settings-header h1 {
+  margin: 10px 0;
+  color: #202c39;
+  font-size: 32px;
+}
+
+.settings-header p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.settings-message {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 18px;
+  margin-bottom: 20px;
+  background: #eaf0eb;
+  color: #426451;
+  font-size: 13px;
+}
+
+.settings-message button {
+  border: none;
+  background: transparent;
+  color: inherit;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.settings-section {
+  padding: 27px;
+  margin-bottom: 22px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+}
+
+.settings-section-heading {
+  margin-bottom: 25px;
+}
+
+.settings-section-heading h2 {
+  margin: 0 0 7px;
+  color: #202c39;
+  font-size: 19px;
+}
+
+.settings-section-heading p {
+  margin: 0;
+  color: #888;
+  font-size: 13px;
+}
+
+.settings-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.settings-password-fields {
+  display: grid;
+  gap: 18px;
+  max-width: 550px;
+}
+
+.settings-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.settings-field label {
+  color: #454545;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.settings-field input {
+  width: 100%;
+  padding: 12px 13px;
+  border: 1px solid #e2ded6;
+  outline: none;
+  color: #202c39;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+.settings-field input:focus {
+  border-color: #557b68;
+}
+
+.settings-form-footer {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eeeae3;
+}
+
+.settings-save {
+  padding: 11px 18px;
+  border: none;
+  background: #557b68;
+  color: #fff;
+  cursor: pointer;
+  font-size: 12px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.settings-save:hover {
+  background: #426451;
+}
+
+.settings-preferences {
+  display: flex;
+  flex-direction: column;
+}
+
+.settings-preference {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 17px 0;
+  border-bottom: 1px solid #eeeae3;
+  cursor: pointer;
+}
+
+.settings-preference:first-child {
+  padding-top: 0;
+}
+
+.settings-preference:last-child {
+  border-bottom: none;
+}
+
+.settings-preference strong,
+.settings-preference span {
+  display: block;
+}
+
+.settings-preference strong {
+  margin-bottom: 5px;
+  color: #303b45;
+  font-size: 13px;
+}
+
+.settings-preference div span {
+  color: #888;
+  font-size: 12px;
+}
+
+.settings-preference input {
+  width: 17px;
+  height: 17px;
+  accent-color: #557b68;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.settings-theme-options {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+}
+
+.settings-theme-options button {
+  position: relative;
+  padding: 12px;
+  border: 1px solid #e8e3da;
+  background: #fff;
+  color: #202c39;
+  cursor: pointer;
+  text-align: left;
+}
+
+.settings-theme-options button.selected {
+  border: 2px solid #557b68;
+  padding: 11px;
+}
+
+.theme-preview {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  height: 75px;
+  padding: 10px;
+  margin-bottom: 12px;
+  background: #f6f3ed;
+  border: 1px solid #e8e3da;
+}
+
+.theme-preview span:first-child {
+  width: 55%;
+  height: 8px;
+  background: #202c39;
+}
+
+.theme-preview span:last-child {
+  width: 80%;
+  height: 5px;
+  background: #c7c0b4;
+}
+
+.theme-preview.dark {
+  background: #202c39;
+  border-color: #35434e;
+}
+
+.theme-preview.dark span:first-child {
+  background: #f3f0e9;
+}
+
+.theme-preview.dark span:last-child {
+  background: #91ae9a;
+}
+
+.theme-preview.system {
+  background: linear-gradient(
+    90deg,
+    #f6f3ed 50%,
+    #202c39 50%
+  );
+}
+
+.theme-preview.system span:first-child {
+  background: linear-gradient(
+    90deg,
+    #202c39 50%,
+    #f3f0e9 50%
+  );
+}
+
+.settings-theme-options button > strong {
+  font-size: 13px;
+}
+
+.theme-check {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  color: #557b68;
+  font-weight: 700;
+}
+
+.settings-theme-note {
+  margin: 17px 0 0;
+  color: #888;
+  font-size: 12px;
+}
