@@ -1,0 +1,273 @@
+
+.candidate-dashboard {
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+.dashboard-welcome {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.dashboard-eyebrow,
+.section-eyebrow {
+  color: #557b68;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.8px;
+}
+
+.dashboard-welcome h1 {
+  color: #202c39;
+  font-size: 32px;
+  margin: 12px 0 8px;
+}
+
+.dashboard-welcome p {
+  color: #777;
+  font-size: 14px;
+}
+
+.dashboard-primary-button {
+  background: #202c39;
+  color: #fff;
+  text-decoration: none;
+  padding: 14px 20px;
+  font-size: 13px;
+}
+
+.dashboard-primary-button span {
+  margin-left: 10px;
+}
+
+.profile-completion {
+  background: #fff;
+  padding: 27px 30px;
+  border: 1px solid #e8e3da;
+  margin-bottom: 40px;
+}
+
+.completion-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.completion-info h2 {
+  color: #202c39;
+  font-size: 19px;
+  margin: 10px 0 7px;
+}
+
+.completion-info p {
+  color: #777;
+  font-size: 13px;
+}
+
+.completion-info > strong {
+  color: #557b68;
+  font-size: 27px;
+}
+
+.completion-track {
+  height: 7px;
+  background: #eeeae2;
+  margin: 22px 0 15px;
+}
+
+.completion-progress {
+  width: 75%;
+  height: 100%;
+  background: #557b68;
+}
+
+.profile-completion > a {
+  color: #557b68;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dashboard-section {
+  margin-bottom: 40px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.section-heading h2 {
+  color: #202c39;
+  font-size: 21px;
+  margin-top: 7px;
+}
+
+.section-heading > a {
+  color: #557b68;
+  font-size: 13px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.application-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: #fff;
+  border: 1px solid #e8e3da;
+}
+
+.stat-item {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  border-right: 1px solid #e8e3da;
+}
+
+.stat-item:last-child {
+  border-right: none;
+}
+
+.stat-icon {
+  color: #557b68;
+  font-size: 19px;
+}
+
+.stat-item strong {
+  color: #202c39;
+  font-size: 27px;
+}
+
+.stat-item > span:last-child {
+  color: #777;
+  font-size: 12px;
+}
+
+.applications-table {
+  background: #fff;
+  border: 1px solid #e8e3da;
+}
+
+.application-table-header,
+.application-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  align-items: center;
+  gap: 15px;
+  padding: 18px 24px;
+}
+
+.application-table-header {
+  background: #fdfcf9;
+  color: #888;
+  font-size: 10px;
+  letter-spacing: 1px;
+  font-weight: 700;
+  border-bottom: 1px solid #e8e3da;
+}
+
+.application-row {
+  border-bottom: 1px solid #eeeae2;
+}
+
+.application-row:last-child {
+  border-bottom: none;
+}
+
+.application-company {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.company-avatar {
+  width: 38px;
+  height: 38px;
+  background: #e8eee9;
+  color: #557b68;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+
+.application-company div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.application-company strong {
+  color: #202c39;
+  font-size: 13px;
+}
+
+.application-company span,
+.application-date {
+  color: #888;
+  font-size: 12px;
+}
+
+.application-status {
+  width: fit-content;
+  padding: 6px 10px;
+  font-size: 11px;
+  background: #f1f0ec;
+  color: #777;
+}
+
+.application-status.under-review {
+  background: #edf1f5;
+  color: #536b83;
+}
+
+.application-status.shortlisted {
+  background: #e9f1eb;
+  color: #557b68;
+}
+
+.recommended-jobs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.recommended-job {
+  background: #fff;
+  border: 1px solid #e8e3da;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.recommended-job h3 {
+  color: #202c39;
+  font-size: 16px;
+  margin-bottom: 7px;
+}
+
+.recommended-job p {
+  color: #557b68;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.recommended-job span {
+  color: #888;
+  font-size: 12px;
+}
+
+.recommended-job a {
+  color: #557b68;
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
