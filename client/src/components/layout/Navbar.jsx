@@ -10,6 +10,7 @@ function Navbar() {
       </Link>
 
       <nav className="navbar__links">
+        <Link to='/'>Home</Link>
         <Link to="/jobs">Find jobs</Link>
         <Link to="/companies">Companies</Link>
       </nav>

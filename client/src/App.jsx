@@ -1,5 +1,5 @@
 
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
 
 import Navbar from './components/layout/Navbar';
 import Footer from './components/layout/Footer';
@@ -23,12 +23,19 @@ import Applications from './pages/Candidate/Applications/Applications';
 import Notifications from './pages/Candidate/Notifications/Notifications';
 import Settings from './pages/Candidate/Settings/Settings';
 
-function App() {
-  return (
-    <BrowserRouter>
-      <Navbar />
+function AppContent() {
+  const location = useLocation();
 
-      <Routes>
+  const isDashboardRoute =
+    location.pathname.startsWith('/candidate') ||
+    location.pathname.startsWith('/employer') ||
+    location.pathname.startsWith('/admin');
+
+    return (
+      <>
+        {!isDashboardRoute && <Navbar />}
+
+        <Routes>
         <Route path="/" element={<Home />} />
         <Route path="/jobs" element={<Jobs />} />
         <Route path="/jobs/:id" element={<JobDetails />} />
@@ -49,7 +56,15 @@ function App() {
         <Route path="/candidate/settings" element={<Settings />} />
       </Routes>
 
-      <Footer />
+        {!isDashboardRoute && <Footer />}
+      </>
+    )
+}
+
+function App() {
+  return (
+    <BrowserRouter>
+      <AppContent />
     </BrowserRouter>
   );
 }
