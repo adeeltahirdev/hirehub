@@ -16,6 +16,7 @@ import Register from './pages/Auth/Register/Register';
 import ForgotPassword from './pages/Auth/ForgotPassword/ForgotPassword';
 import VerifyEmail from './pages/Auth/VerifyEmail/VerifyEmail';
 import Dashboard from './pages/Candidate/Dashboard/Dashboard';
+import Profile from './pages/Candidate/Profile/Profile';
 
 function App() {
   return (
@@ -35,6 +36,7 @@ function App() {
         <Route path="/forgot-password" element={<ForgotPassword />} />
         <Route path="/verify-email" element={<VerifyEmail />} />
         <Route path="/candidate/dashboard" element={<Dashboard />} />
+        <Route path="/candidate/profile" element={<Profile />} />
       </Routes>
 
       <Footer />
