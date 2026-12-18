@@ -1,0 +1,140 @@
+
+.saved-jobs-page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.saved-jobs-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.saved-jobs-header h1 {
+  margin: 10px 0;
+  color: #202c39;
+  font-size: 32px;
+}
+
+.saved-jobs-header p {
+  margin: 0;
+  color: #777;
+}
+
+.dashboard-eyebrow {
+  color: #557b68;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+.saved-jobs-browse {
+  display: inline-block;
+  padding: 12px 18px;
+  background: #557b68;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background 0.2s ease;
+}
+
+.saved-jobs-browse:hover {
+  background: #426451;
+}
+
+.saved-jobs-summary {
+  padding: 25px;
+  margin-bottom: 35px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+}
+
+.saved-jobs-summary span {
+  display: block;
+  color: #777;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.saved-jobs-summary strong {
+  display: block;
+  margin-top: 12px;
+  color: #202c39;
+  font-size: 36px;
+}
+
+.saved-jobs-summary p {
+  margin: 5px 0 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.saved-jobs-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.saved-jobs-list-header h2 {
+  margin: 0;
+  color: #202c39;
+  font-size: 20px;
+}
+
+.saved-jobs-list-header span {
+  color: #777;
+  font-size: 13px;
+}
+
+.saved-job-item {
+  margin-bottom: 20px;
+}
+
+.saved-job-remove {
+  display: block;
+  margin: 10px 0 0 auto;
+  padding: 8px 12px;
+  border: 1px solid #e8e3da;
+  background: transparent;
+  color: #8b514d;
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s ease;
+}
+
+.saved-job-remove:hover {
+  background: #f7eeec;
+  border-color: #d8b8b3;
+}
+
+.saved-jobs-empty {
+  padding: 65px 25px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+  text-align: center;
+}
+
+.saved-jobs-empty-icon {
+  display: block;
+  margin-bottom: 15px;
+  color: #557b68;
+  font-size: 42px;
+}
+
+.saved-jobs-empty h2 {
+  margin: 0 0 10px;
+  color: #202c39;
+  font-size: 22px;
+}
+
+.saved-jobs-empty p {
+  max-width: 430px;
+  margin: 0 auto 22px;
+  color: #777;
+  font-size: 14px;
+  line-height: 1.7;
+}

@@ -18,6 +18,7 @@ import VerifyEmail from './pages/Auth/VerifyEmail/VerifyEmail';
 import Dashboard from './pages/Candidate/Dashboard/Dashboard';
 import Profile from './pages/Candidate/Profile/Profile';
 import Resume from './pages/Candidate/Resume/Resume';
+import SavedJobs from './pages/Candidate/SavedJobs/SavedJobs';
 
 function App() {
   return (
@@ -39,6 +40,7 @@ function App() {
         <Route path="/candidate/dashboard" element={<Dashboard />} />
         <Route path="/candidate/profile" element={<Profile />} />
         <Route path="/candidate/resume" element={<Resume />} />
+        <Route path="/candidate/saved-jobs" element={<SavedJobs />} />
       </Routes>
 
       <Footer />
