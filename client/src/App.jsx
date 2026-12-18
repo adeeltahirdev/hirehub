@@ -20,6 +20,7 @@ import Profile from './pages/Candidate/Profile/Profile';
 import Resume from './pages/Candidate/Resume/Resume';
 import SavedJobs from './pages/Candidate/SavedJobs/SavedJobs';
 import Applications from './pages/Candidate/Applications/Applications';
+import Notifications from './pages/Candidate/Notifications/Notifications';
 
 function App() {
   return (
@@ -43,6 +44,7 @@ function App() {
         <Route path="/candidate/resume" element={<Resume />} />
         <Route path="/candidate/saved-jobs" element={<SavedJobs />} />
         <Route path="/candidate/applications" element={<Applications />} />
+        <Route path="/candidate/notifications" element={<Notifications />} />
       </Routes>
 
       <Footer />
