@@ -1,0 +1,224 @@
+
+.company-profile-page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.company-profile-header {
+  margin-bottom: 30px;
+}
+
+.company-profile-eyebrow {
+  color: #557b68;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.company-profile-header h1 {
+  color: #202c39;
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.company-profile-header > div > p:last-child {
+  color: #777;
+  margin: 0;
+}
+
+.approval-panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 24px;
+  margin-bottom: 25px;
+  border: 1px solid #e8e3da;
+  border-radius: 6px;
+  background: #fff;
+}
+
+.approval-label {
+  color: #777;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.approval-panel h3 {
+  color: #202c39;
+  font-size: 20px;
+  margin: 8px 0;
+}
+
+.approval-panel p {
+  color: #777;
+  font-size: 14px;
+  margin: 0;
+}
+
+.approval-status-badge {
+  padding: 8px 14px;
+  border-radius: 4px;
+  background: #f5edda;
+  color: #8a6727;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.approval-panel.approved .approval-status-badge {
+  background: #e4efe7;
+  color: #3f7051;
+}
+
+.approval-panel.rejected .approval-status-badge {
+  background: #f7e6e3;
+  color: #a34d42;
+}
+
+.company-profile-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.company-form-section {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+  border-radius: 6px;
+}
+
+.company-section-heading {
+  margin-bottom: 25px;
+}
+
+.company-section-heading h2 {
+  color: #202c39;
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.company-section-heading p {
+  color: #888;
+  font-size: 13px;
+  margin: 0;
+}
+
+.company-logo-area {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 28px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #eee9e1;
+}
+
+.company-logo-placeholder {
+  width: 65px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #e7eee8;
+  color: #557b68;
+  font-size: 25px;
+  font-weight: 700;
+  border-radius: 6px;
+}
+
+.company-logo-area h3 {
+  color: #202c39;
+  font-size: 15px;
+  margin: 0 0 6px;
+}
+
+.company-logo-area p {
+  color: #888;
+  font-size: 12px;
+  margin: 0;
+}
+
+.company-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.company-form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.company-form-group label {
+  color: #202c39;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.company-form-group input,
+.company-form-group select,
+.company-form-group textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #e2ddd4;
+  border-radius: 4px;
+  background: #fff;
+  color: #202c39;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.company-form-group input:focus,
+.company-form-group select:focus,
+.company-form-group textarea:focus {
+  border-color: #557b68;
+}
+
+.company-form-group textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.company-form-message {
+  padding: 14px 16px;
+  background: #e7eee8;
+  color: #3f7051;
+  border-left: 3px solid #557b68;
+  font-size: 14px;
+}
+
+.company-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-bottom: 25px;
+}
+
+.company-form-actions button {
+  padding: 12px 20px;
+  border: 1px solid #557b68;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.company-save-button {
+  background: #fff;
+  color: #557b68;
+}
+
+.company-submit-button {
+  background: #557b68;
+  color: #fff;
+}
+
+.company-submit-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

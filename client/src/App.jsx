@@ -23,6 +23,7 @@ import Applications from './pages/Candidate/Applications/Applications';
 import Notifications from './pages/Candidate/Notifications/Notifications';
 import Settings from './pages/Candidate/Settings/Settings';
 import EmployerDashboard from './pages/Employer/Dashboard/Dashboard';
+import CompanyProfile from './pages/Employer/CompanyProfile/CompanyProfile';
 
 function AppContent() {
   const location = useLocation();
@@ -56,6 +57,7 @@ function AppContent() {
         <Route path="/candidate/notifications" element={<Notifications />} />
         <Route path="/candidate/settings" element={<Settings />} />
         <Route path="/employer/dashboard" element={<EmployerDashboard />} />
+        <Route path="/employer/company" element={<CompanyProfile />} />
       </Routes>
 
         {!isDashboardRoute && <Footer />}
