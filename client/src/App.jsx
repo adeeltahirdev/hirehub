@@ -27,6 +27,7 @@ import CompanyProfile from './pages/Employer/CompanyProfile/CompanyProfile';
 import CreateJob from './pages/Employer/CreateJob/CreateJob';
 import ManageJobs from './pages/Employer/ManageJobs/ManageJobs';
 import Applicants from './pages/Employer/Applicants/Applicants';
+import EmployerNotifications from './pages/Employer/Notifications/Notifications';
 
 function AppContent() {
   const location = useLocation();
@@ -64,6 +65,7 @@ function AppContent() {
         <Route path="/employer/jobs/create" element={<CreateJob />} />
         <Route path="/employer/jobs" element={<ManageJobs />} />
         <Route path="/employer/applicants" element={<Applicants />} />
+        <Route path="/employer/notifications" element={<EmployerNotifications />} />
       </Routes>
 
         {!isDashboardRoute && <Footer />}
