@@ -1,0 +1,160 @@
+
+.create-job-page {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.create-job-header {
+  margin-bottom: 25px;
+}
+
+.create-job-eyebrow {
+  color: #557b68;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 10px;
+}
+
+.create-job-header h1 {
+  color: #202c39;
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.create-job-header > div > p:last-child {
+  color: #777;
+  margin: 0;
+}
+
+.create-job-notice {
+  padding: 16px 18px;
+  margin-bottom: 24px;
+  background: #e7eee8;
+  border-left: 3px solid #557b68;
+  color: #43594a;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.create-job-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.create-job-section {
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+  border-radius: 6px;
+}
+
+.create-job-section-heading {
+  margin-bottom: 25px;
+}
+
+.create-job-section-heading h2 {
+  color: #202c39;
+  font-size: 19px;
+  margin: 0 0 7px;
+}
+
+.create-job-section-heading p {
+  color: #888;
+  font-size: 13px;
+  margin: 0;
+}
+
+.create-job-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.create-job-field {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.create-job-field.full-width {
+  grid-column: 1 / -1;
+}
+
+.create-job-field label {
+  color: #202c39;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.create-job-field input,
+.create-job-field select,
+.create-job-field textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border: 1px solid #e2ddd4;
+  border-radius: 4px;
+  background: #fff;
+  color: #202c39;
+  font-family: inherit;
+  font-size: 14px;
+  outline: none;
+}
+
+.create-job-field input:focus,
+.create-job-field select:focus,
+.create-job-field textarea:focus {
+  border-color: #557b68;
+}
+
+.create-job-field textarea {
+  resize: vertical;
+  line-height: 1.7;
+}
+
+.create-job-field small {
+  color: #888;
+  font-size: 12px;
+}
+
+.create-job-message {
+  padding: 14px 16px;
+  background: #e7eee8;
+  color: #3f7051;
+  border-left: 3px solid #557b68;
+  font-size: 14px;
+}
+
+.create-job-status {
+  color: #777;
+  font-size: 13px;
+  margin: 0;
+}
+
+.create-job-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  padding-bottom: 25px;
+}
+
+.create-job-actions button {
+  padding: 12px 20px;
+  border: 1px solid #557b68;
+  border-radius: 4px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.create-job-draft-button {
+  background: #fff;
+  color: #557b68;
+}
+
+.create-job-publish-button {
+  background: #557b68;
+  color: #fff;
+}
