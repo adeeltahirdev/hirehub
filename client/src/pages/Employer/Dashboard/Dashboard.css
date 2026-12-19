@@ -1,0 +1,268 @@
+
+.employer-dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.employer-dashboard-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 35px;
+}
+
+.employer-dashboard-header h1 {
+  margin: 10px 0;
+  color: #202c39;
+  font-size: 32px;
+}
+
+.employer-dashboard-header p {
+  margin: 0;
+  color: #777;
+  font-size: 14px;
+}
+
+.approval-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 13px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.approval-badge > span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.approval-badge.approved {
+  background: #e8f1eb;
+  color: #557b68;
+}
+
+.approval-badge.pending {
+  background: #f5f0e3;
+  color: #95783d;
+}
+
+.approval-badge.rejected {
+  background: #f6eae8;
+  color: #a45e55;
+}
+
+.employer-approval-notice {
+  padding: 20px 23px;
+  margin-bottom: 25px;
+  border-left: 3px solid;
+}
+
+.employer-approval-notice.pending {
+  background: #f5f0e3;
+  border-color: #c2a45d;
+}
+
+.employer-approval-notice.rejected {
+  background: #f6eae8;
+  border-color: #a45e55;
+}
+
+.employer-approval-notice h3 {
+  margin: 0 0 7px;
+  color: #303b45;
+  font-size: 15px;
+}
+
+.employer-approval-notice p {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.employer-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 35px;
+}
+
+.employer-stat-card {
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+}
+
+.employer-stat-card > span {
+  color: #777;
+  font-size: 12px;
+}
+
+.employer-stat-card strong {
+  display: block;
+  margin: 12px 0 6px;
+  color: #202c39;
+  font-size: 31px;
+}
+
+.employer-stat-card p {
+  margin: 0;
+  color: #999;
+  font-size: 11px;
+}
+
+.employer-dashboard-section {
+  margin-bottom: 30px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+}
+
+.employer-section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 23px 25px;
+}
+
+.employer-section-header h2 {
+  margin: 0 0 7px;
+  color: #202c39;
+  font-size: 19px;
+}
+
+.employer-section-header p {
+  margin: 0;
+  color: #888;
+  font-size: 12px;
+}
+
+.employer-section-header a {
+  color: #557b68;
+  font-size: 12px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.employer-section-header a:hover {
+  text-decoration: underline;
+}
+
+.employer-jobs-table-wrapper {
+  overflow-x: auto;
+}
+
+.employer-jobs-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.employer-jobs-table th,
+.employer-jobs-table td {
+  padding: 16px 25px;
+  border-top: 1px solid #eeeae3;
+  white-space: nowrap;
+}
+
+.employer-jobs-table th {
+  color: #888;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.employer-jobs-table td {
+  color: #454545;
+  font-size: 12px;
+}
+
+.employer-jobs-table td:first-child {
+  color: #202c39;
+  font-weight: 600;
+}
+
+.job-status,
+.applicant-status {
+  display: inline-block;
+  padding: 6px 9px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.job-status.active {
+  background: #e8f1eb;
+  color: #557b68;
+}
+
+.job-status.pending {
+  background: #f5f0e3;
+  color: #95783d;
+}
+
+.job-status.closed {
+  background: #efefef;
+  color: #777;
+}
+
+.employer-applicants-list {
+  padding: 0 25px;
+}
+
+.employer-applicant {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 17px 0;
+  border-top: 1px solid #eeeae3;
+}
+
+.applicant-avatar {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  background: #eee9df;
+  color: #557b68;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.applicant-info {
+  flex: 1;
+}
+
+.applicant-info h3 {
+  margin: 0 0 5px;
+  color: #202c39;
+  font-size: 13px;
+}
+
+.applicant-info p {
+  margin: 0;
+  color: #888;
+  font-size: 11px;
+}
+
+.applicant-date {
+  color: #888;
+  font-size: 11px;
+}
+
+.applicant-status.new {
+  background: #eaf0f5;
+  color: #52718a;
+}
+
+.applicant-status.under-review {
+  background: #f5f0e3;
+  color: #95783d;
+}
+
+.applicant-status.shortlisted {
+  background: #e8f1eb;
+  color: #557b68;
+}
