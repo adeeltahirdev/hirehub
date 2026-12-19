@@ -1,0 +1,283 @@
+
+.admin-users-page {
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.admin-users-header {
+  margin-bottom: 28px;
+}
+
+.admin-users-header h1 {
+  color: #202c39;
+  font-size: 30px;
+  margin: 0 0 8px;
+}
+
+.admin-users-header > div > p:last-child {
+  color: #888;
+  font-size: 13px;
+  margin: 0;
+}
+
+.admin-users-message {
+  padding: 13px 16px;
+  margin-bottom: 20px;
+  background: #e7eee8;
+  border-left: 3px solid #557b68;
+  color: #3f7051;
+  font-size: 13px;
+}
+
+.admin-users-stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.admin-users-stats article {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  padding: 22px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+  border-radius: 5px;
+}
+
+.admin-users-stats article span {
+  color: #888;
+  font-size: 12px;
+}
+
+.admin-users-stats article strong {
+  color: #202c39;
+  font-size: 27px;
+}
+
+.admin-users-content {
+  padding: 24px;
+  background: #fff;
+  border: 1px solid #e8e3da;
+  border-radius: 5px;
+}
+
+.admin-users-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.admin-users-toolbar input {
+  flex: 1;
+  min-width: 220px;
+}
+
+.admin-users-toolbar input,
+.admin-users-toolbar select {
+  padding: 11px 13px;
+  background: #fff;
+  color: #202c39;
+  border: 1px solid #e2ddd4;
+  border-radius: 4px;
+  outline: none;
+  font-size: 12px;
+}
+
+.admin-users-toolbar input:focus,
+.admin-users-toolbar select:focus {
+  border-color: #557b68;
+}
+
+.admin-users-table-wrapper {
+  overflow-x: auto;
+}
+
+.admin-users-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.admin-users-table th {
+  padding: 13px 12px;
+  color: #999;
+  font-size: 10px;
+  font-weight: 600;
+  white-space: nowrap;
+  border-bottom: 1px solid #eee9e1;
+}
+
+.admin-users-table td {
+  padding: 17px 12px;
+  color: #666;
+  font-size: 11px;
+  border-bottom: 1px solid #f0ede7;
+}
+
+.admin-users-table td:first-child {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.admin-users-table td strong {
+  color: #202c39;
+  font-size: 12px;
+}
+
+.admin-users-table td span:not(.admin-user-status) {
+  color: #999;
+  font-size: 10px;
+}
+
+.admin-user-status {
+  display: inline-block;
+  padding: 6px 9px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 600;
+}
+
+.admin-user-status.active {
+  background: #e7eee8;
+  color: #557b68;
+}
+
+.admin-user-status.deactivated {
+  background: #f7e9e6;
+  color: #a34d42;
+}
+
+.admin-user-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.admin-user-actions button,
+.admin-user-modal-footer button {
+  padding: 8px 10px;
+  border-radius: 3px;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-user-view {
+  background: transparent;
+  color: #557b68;
+  border: 1px solid #cbd9cf;
+}
+
+.admin-user-deactivate {
+  background: #fff;
+  color: #a34d42;
+  border: 1px solid #d9aaa3;
+}
+
+.admin-user-activate {
+  background: #557b68;
+  color: #fff;
+  border: 1px solid #557b68;
+}
+
+.admin-users-empty {
+  padding: 45px 20px;
+  text-align: center;
+}
+
+.admin-users-empty h3 {
+  color: #202c39;
+  font-size: 16px;
+  margin: 0 0 8px;
+}
+
+.admin-users-empty p {
+  color: #999;
+  font-size: 12px;
+  margin: 0;
+}
+
+.admin-user-modal-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: rgba(19, 28, 36, 0.65);
+}
+
+.admin-user-modal {
+  width: 100%;
+  max-width: 550px;
+  padding: 28px;
+  background: #fff;
+  border-radius: 6px;
+}
+
+.admin-user-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 15px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #eee9e1;
+}
+
+.admin-user-modal-header p {
+  color: #557b68;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  margin: 0 0 8px;
+}
+
+.admin-user-modal-header h2 {
+  color: #202c39;
+  font-size: 21px;
+  margin: 0;
+}
+
+.admin-user-modal-header button {
+  background: transparent;
+  color: #777;
+  border: none;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.admin-user-details {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  padding: 25px 0;
+}
+
+.admin-user-details > div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.admin-user-details span {
+  color: #999;
+  font-size: 11px;
+}
+
+.admin-user-details strong {
+  color: #202c39;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+
+.admin-user-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 18px;
+  border-top: 1px solid #eee9e1;
+}

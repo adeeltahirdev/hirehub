@@ -29,6 +29,11 @@ import ManageJobs from './pages/Employer/ManageJobs/ManageJobs';
 import Applicants from './pages/Employer/Applicants/Applicants';
 import EmployerNotifications from './pages/Employer/Notifications/Notifications';
 import EmployerSettings from './pages/Employer/Settings/Settings';
+import AdminDashboard from './pages/Admin/Dashboard/Dashboard';
+import EmployerApprovals from './pages/Admin/EmployerApprovals/EmployerApprovals';
+import UserManagement from './pages/Admin/UserManagement/UserManagement';
+import JobModeration from './pages/Admin/JobModeration/JobModeration';
+import AdminReports from './pages/Admin/Reports/Reports';
 
 function AppContent() {
   const location = useLocation();
@@ -68,6 +73,11 @@ function AppContent() {
         <Route path="/employer/applicants" element={<Applicants />} />
         <Route path="/employer/notifications" element={<EmployerNotifications />} />
         <Route path="/employer/settings" element={<EmployerSettings />} />
+        <Route path="/admin/dashboard" element={<AdminDashboard />} />
+        <Route path="/admin/employers" element={<EmployerApprovals />} />
+        <Route path="/admin/users" element={<UserManagement />} />
+        <Route path="/admin/jobs" element={<JobModeration />} />
+        <Route path="/admin/reports" element={<AdminReports />} />
       </Routes>
 
         {!isDashboardRoute && <Footer />}
