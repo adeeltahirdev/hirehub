@@ -1,0 +1,32 @@
+/* =========================================
+   GLOBAL RESPONSIVE FOUNDATIONS
+========================================= */
+
+/* Make media elements adapt to their containers */
+img,
+video,
+iframe {
+  max-width: 100%;
+}
+
+/* Prevent form controls from exceeding their containers */
+input,
+textarea,
+select,
+button {
+  max-width: 100%;
+}
+
+/* Tablet and smaller screens */
+@media (max-width: 1023px) {
+  html {
+    scroll-padding-top: 20px;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 767px) {
+  body {
+    min-width: 320px;
+  }
+}
