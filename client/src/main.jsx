@@ -1,8 +1,8 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import './index.css'
-import './styles/MediaQueries.css'
 import App from './App.jsx'
+import './styles/MediaQueries.css'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
