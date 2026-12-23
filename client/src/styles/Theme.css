@@ -31,14 +31,11 @@ html[data-theme="dark"] #root li {
 }
 
 html[data-theme="dark"] #root p,
-html[data-theme="dark"] #root small,
-html[data-theme="dark"] #root span {
+html[data-theme="dark"] #root small
+{
   color: #c0cbd3;
 }
 
-html[data-theme="dark"] #root a {
-  color: #a8c9b1;
-}
 
 html[data-theme="dark"] #root button {
   color: #e8edf1;
@@ -1093,4 +1090,66 @@ html[data-theme="dark"] #root :is(
     background-color 0.2s ease,
     color 0.2s ease,
     border-color 0.2s ease;
+}
+
+/* =========================================
+   BUTTON TEXT VISIBILITY FIXES
+========================================= */
+
+/* Register page: role selection buttons */
+html[data-theme="dark"] #root .register-role button {
+  background-color: #293744;
+  border: 1px solid #465563;
+  color: #e8edf1;
+}
+
+html[data-theme="dark"] #root .register-role button.active {
+  background-color: #2d403b;
+  border-color: #91ae9a;
+  color: #a8c9b1;
+}
+
+/* Dashboard: ordinary action buttons */
+html[data-theme="dark"] #root .dashboard-main button {
+  background-color: #293744;
+  border-color: #465563;
+  color: #e8edf1;
+}
+
+/* Dashboard: primary actions */
+html[data-theme="dark"] #root .dashboard-main :is(
+  .dashboard-primary-button,
+  .manage-create-button,
+  .settings-save,
+  .employer-settings-save,
+  .resume-save-button,
+  .resume-choose-button,
+  .profile-form-actions button
+) {
+  background-color: #557b68;
+  border-color: #557b68;
+  color: #ffffff;
+}
+
+/* Candidate dashboard: Explore jobs link */
+html[data-theme="dark"] #root .dashboard-primary-button,
+html[data-theme="dark"] #root .dashboard-primary-button span {
+  color: #ffffff;
+}
+
+/* Sidebar: Sign out */
+html[data-theme="dark"] #root .sidebar-signout {
+  background: transparent;
+  border: none;
+  color: #b8c2cb;
+}
+
+html[data-theme="dark"] #root .sidebar-signout:hover {
+  color: #ffffff;
+}
+
+/* Disabled buttons */
+html[data-theme="dark"] #root button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
 }
