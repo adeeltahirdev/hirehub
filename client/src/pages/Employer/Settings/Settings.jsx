@@ -1,5 +1,6 @@
 
 import { useState } from 'react';
+import { useTheme } from '../../../context/ThemeContext.jsx';
 import DashboardLayout from '../../../components/dashboard/DashboardLayout/DashboardLayout';
 import employerNavigation from '../../../data/employerNavigation';
 import './Settings.css';
@@ -26,7 +27,7 @@ function Settings() {
     marketingEmails: false,
   });
 
-  const [theme, setTheme] = useState('Light');
+  const {theme, setTheme} = useTheme();
   const [message, setMessage] = useState('');
 
   const handleAccountChange = (event) => {
@@ -311,17 +312,24 @@ function Settings() {
             <p>Choose how HireHub looks when you use it.</p>
           </div>
 
-          <div className="employer-settings-field theme-field">
-            <label htmlFor="theme">Theme preference</label>
-            <select
-              id="theme"
-              value={theme}
-              onChange={handleThemeChange}
-            >
-              <option value="Light">Light</option>
-              <option value="Dark">Dark</option>
-              <option value="System">System default</option>
-            </select>
+          <div className="settings-theme-options">
+            {['Light', 'Dark', 'System'].map((option) => (
+              <button
+                type="button"
+                key={option}
+                className={theme === option ? 'selected' : ''}
+                onClick={() => setTheme(option)}
+              >
+                <span className={`theme-preview ${option.toLowerCase()}`}>
+                  <span />
+                  <span />
+                </span>
+                <strong>{option}</strong>
+                <span className="theme-check">
+                  {theme === option ? '✓' : ''}
+                </span>
+              </button>
+            ))}
           </div>
         </section>
 

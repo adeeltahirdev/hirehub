@@ -1,5 +1,6 @@
 
 import { useState } from 'react';
+import { useTheme } from '../../../context/ThemeContext.jsx';
 
 import DashboardLayout from '../../../components/dashboard/DashboardLayout/DashboardLayout';
 import candidateNavigation from '../../../data/candidateNavigation';
@@ -25,7 +26,7 @@ function Settings() {
     marketingUpdates: false,
   });
 
-  const [theme, setTheme] = useState('Light');
+  const {theme, setTheme} = useTheme();
   const [message, setMessage] = useState('');
 
   const handleAccountChange = (event) => {
@@ -319,11 +320,6 @@ function Settings() {
               </button>
             ))}
           </div>
-
-          <p className="settings-theme-note">
-            Theme selection is currently a preview preference.
-            Global theme support will be added during final refinement.
-          </p>
         </section>
       </div>
     </DashboardLayout>
