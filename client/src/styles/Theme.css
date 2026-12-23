@@ -13,42 +13,74 @@ html[data-theme="dark"] body {
   color: #e8edf1;
 }
 
+
 /* =========================================
-   GLOBAL TEXT
+   GLOBAL DARK THEME TEXT
 ========================================= */
 
-html[data-theme="dark"] #root * {
+html[data-theme="dark"] #root h1,
+html[data-theme="dark"] #root h2,
+html[data-theme="dark"] #root h3,
+html[data-theme="dark"] #root h4,
+html[data-theme="dark"] #root strong,
+html[data-theme="dark"] #root label,
+html[data-theme="dark"] #root th,
+html[data-theme="dark"] #root td,
+html[data-theme="dark"] #root li {
   color: #e8edf1;
 }
 
-html[data-theme="dark"] #root a,
+html[data-theme="dark"] #root p,
+html[data-theme="dark"] #root small,
+html[data-theme="dark"] #root span {
+  color: #c0cbd3;
+}
+
+html[data-theme="dark"] #root a {
+  color: #a8c9b1;
+}
+
 html[data-theme="dark"] #root button {
   color: #e8edf1;
 }
 
+/* Preserve white text on primary buttons */
+
+html[data-theme="dark"] #root :is(
+  .navbar__signup,
+  .hero__search button,
+  .applications-browse,
+  .saved-jobs-browse,
+  .job-details__apply,
+  .profile-form-actions button,
+  .resume-save-button,
+  .settings-save,
+  .employer-settings-save,
+  .manage-create-button,
+  .mark-all-read-button,
+  .login-form button,
+  .register-form__submit,
+  .contact-form button,
+  .admin-approval-banner a
+) {
+  color: #ffffff;
+}
+
 /* Muted text */
 
-html[data-theme="dark"] :is(
+html[data-theme="dark"] #root :is(
   .job-card__company p,
   .job-card__description,
   .job-card__footer p,
   .footer__brand p,
   .footer__column a,
   .footer__bottom p,
-  .about-hero > p:last-child,
-  .about-story__content p,
-  .about-values__grid p,
-  .companies-page__intro > p:not(.companies-page__eyebrow),
   .company-card__location,
   .company-card__description,
   .company-details__identity div > span,
   .company-details__about > p,
-  .contact-page__intro span,
-  .contact-page__info > p,
   .hero__description,
   .hero__hint,
-  .featured-jobs__header > div > p:last-child,
-  .categories__header > div > p:last-child,
   .jobs-page__intro > p:last-child,
   .jobs-page__heading p,
   .job-details__meta,
@@ -78,79 +110,40 @@ html[data-theme="dark"] :is(
   .employer-settings-header p,
   .employer-settings-section-heading p,
   .employer-preference-item span,
-  .employer-danger-section p,
-  .admin-dashboard-header > div:first-child p:last-child,
-  .admin-stat > p,
-  .admin-stat-footer small,
-  .admin-panel-header p,
-  .admin-table td,
-  .admin-table td span,
-  .admin-job-item span,
-  .admin-job-item small,
-  .admin-activity-item p,
-  .admin-activity-item small,
-  .employer-approvals-header > div > p:last-child,
-  .approval-stats article span,
-  .approval-table td,
-  .approval-table td span,
-  .approval-empty-state p,
-  .job-moderation-header > div > p:last-child,
-  .job-moderation-stats article span,
-  .job-moderation-table td,
-  .job-moderation-table td span,
-  .job-moderation-empty p,
-  .admin-reports-header > div > p:last-child,
-  .admin-report-stats article span,
-  .admin-report-stats article small,
-  .admin-report-panel-heading p,
-  .admin-chart-column > span,
-  .admin-chart-column small,
-  .admin-breakdown-item > div > span:last-child,
-  .admin-application-label span,
-  .admin-report-disclaimer,
-  .admin-users-header > div > p:last-child,
-  .admin-users-stats article span,
-  .admin-users-table td,
-  .admin-users-table td span,
-  .admin-users-empty p,
-  .applicants-header p:last-child,
-  .applicant-stat span,
-  .applicants-toolbar p,
-  .applicants-table td,
-  .applicant-identity span,
-  .applicant-detail-item > span,
-  .applicant-detail-item p,
-  .company-profile-header > div > p:last-child,
-  .approval-label,
-  .approval-panel p,
-  .company-section-heading p,
-  .company-logo-area p,
-  .create-job-header > div > p:last-child,
-  .create-job-section-heading p,
-  .create-job-field small,
-  .create-job-status,
-  .employer-dashboard-header p,
-  .employer-stat-card > span,
-  .employer-stat-card p,
-  .employer-section-header p,
-  .employer-jobs-table th,
-  .employer-jobs-table td,
-  .applicant-info p,
-  .applicant-date,
-  .manage-jobs-header p:last-child,
-  .manage-stat span,
-  .manage-jobs-toolbar p,
-  .manage-jobs-table td,
-  .manage-job-title span,
-  .manage-job-location span,
-  .manage-jobs-footer,
-  .employer-notifications-header p:last-child,
-  .employer-notification-summary span,
-  .employer-notification-details > p,
-  .employer-notification-meta
+  .employer-danger-section p
 ) {
   color: #aebbc5;
 }
+
+/* Teal accent text */
+
+html[data-theme="dark"] #root :is(
+  .navbar__logo span,
+  .footer__logo span,
+  .sidebar-brand span,
+  .sidebar-role-label,
+  .hero__eyebrow,
+  .hero h1 span,
+  .section-eyebrow,
+  .featured-jobs__view-all,
+  .categories__view-all,
+  .category__arrow,
+  .job-card__link,
+  .about-eyebrow,
+  .about-story__label p,
+  .about-values__heading p,
+  .companies-page__eyebrow,
+  .company-card__industry,
+  .company-card__explore,
+  .company-details__back,
+  .company-details__identity p,
+  .contact-page__intro > p,
+  .job-details__back,
+  .dashboard-eyebrow
+) {
+  color: #a8c9b1;
+}
+
 
 /* =========================================
    PAGE BACKGROUNDS
@@ -784,4 +777,320 @@ html[data-theme="dark"] :is(
   .applicant-modal-overlay
 ) {
   background-color: rgba(0, 0, 0, 0.72);
+}
+
+
+/* =========================================
+   PUBLIC PAGE CORRECTIONS
+========================================= */
+
+html[data-theme="dark"] #root :is(
+  .navbar,
+  .footer,
+  .job-card,
+  .categories,
+  .jobs-filters,
+  .jobs-page__empty,
+  .company-card,
+  .company-details__header,
+  .company-details__about,
+  .company-details__empty,
+  .job-details__header,
+  .job-details__main,
+  .job-details__sidebar,
+  .contact-form
+) {
+  background-color: #202c39;
+  border-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root .navbar {
+  border-bottom-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root .footer {
+  border-top-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root :is(
+  .featured-jobs,
+  .about-page,
+  .companies-page,
+  .company-details,
+  .job-details,
+  .jobs-page,
+  .contact-page
+) {
+  background-color: #151e28;
+}
+
+html[data-theme="dark"] #root .hero__search {
+  background-color: #202c39;
+}
+
+html[data-theme="dark"] #root .categories {
+  background-color: #202c39;
+}
+
+html[data-theme="dark"] #root .category {
+  border-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root .category:hover {
+  background-color: #293744;
+}
+
+html[data-theme="dark"] #root :is(
+  .about-hero,
+  .about-story,
+  .about-values__grid article,
+  .companies-page__intro,
+  .contact-page__intro
+) {
+  border-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root .company-card__industry {
+  background-color: #2d403b;
+}
+
+html[data-theme="dark"] #root .job-card__company-initial,
+html[data-theme="dark"] #root .company-card__initial,
+html[data-theme="dark"] #root .company-details__initial,
+html[data-theme="dark"] #root .job-details__company-initial {
+  background-color: #2d403b;
+}
+
+html[data-theme="dark"] #root .job-card__tags span {
+  border-color: #465563;
+}
+
+/* =========================================
+   CANDIDATE PAGE CORRECTIONS
+========================================= */
+
+html[data-theme="dark"] #root :is(
+  .application-stat,
+  .applications-content,
+  .notifications-summary > div,
+  .notifications-content,
+  .profile-overview,
+  .profile-section,
+  .resume-upload-section,
+  .resume-current-section,
+  .saved-jobs-summary,
+  .saved-jobs-empty,
+  .settings-section
+) {
+  background-color: #202c39;
+  border-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root :is(
+  .application-item,
+  .notification-item,
+  .profile-section-heading,
+  .application-filters,
+  .notifications-toolbar
+) {
+  border-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root .notification-item.unread {
+  background-color: #293744;
+}
+
+html[data-theme="dark"] #root .application-company,
+html[data-theme="dark"] #root .notification-indicator {
+  background-color: #2d403b;
+}
+
+html[data-theme="dark"] #root :is(
+  .resume-upload-area,
+  .resume-empty-state,
+  .resume-selected-file
+) {
+  background-color: #293744;
+  border-color: #465563;
+}
+
+html[data-theme="dark"] #root .resume-tips {
+  background-color: #2d403b;
+}
+
+html[data-theme="dark"] #root .resume-file-card {
+  border-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root .application-filters button.active,
+html[data-theme="dark"] #root .notification-filters button.active {
+  background-color: #557b68;
+  border-color: #557b68;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] #root .mark-all-read {
+  border-color: #91ae9a;
+  color: #a8c9b1;
+}
+
+html[data-theme="dark"] #root .mark-all-read:hover:not(:disabled) {
+  background-color: #557b68;
+  color: #ffffff;
+}
+
+/* =========================================
+   EMPLOYER PAGE CORRECTIONS
+========================================= */
+
+html[data-theme="dark"] #root :is(
+  .employer-stat-card,
+  .employer-dashboard-section,
+  .manage-stat,
+  .manage-jobs-content,
+  .employer-notification-summary > div,
+  .employer-notifications-content,
+  .employer-settings-section,
+  .applicant-stat,
+  .applicants-content,
+  .company-form-section,
+  .create-job-section
+) {
+  background-color: #202c39;
+  border-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root :is(
+  .employer-applicant,
+  .employer-notification-item,
+  .employer-notification-categories,
+  .employer-preference-item,
+  .manage-job-filters,
+  .employer-jobs-table th,
+  .employer-jobs-table td,
+  .manage-jobs-table td
+) {
+  border-color: #3b4a57;
+}
+
+html[data-theme="dark"] #root .employer-notification-item.unread {
+  background-color: #293744;
+}
+
+html[data-theme="dark"] #root :is(
+  .applicant-avatar,
+  .employer-notification-icon
+) {
+  background-color: #2d403b;
+}
+
+html[data-theme="dark"] #root .manage-jobs-table th {
+  background-color: #293744;
+}
+
+html[data-theme="dark"] #root .employer-notification-filters button.selected,
+html[data-theme="dark"] #root .employer-notification-categories button.selected {
+  color: #a8c9b1;
+  border-bottom-color: #91ae9a;
+}
+
+/* =========================================
+   FORMS, CHECKBOXES AND FILTERS
+========================================= */
+
+html[data-theme="dark"] #root input:not([type="checkbox"]):not([type="radio"]),
+html[data-theme="dark"] #root textarea,
+html[data-theme="dark"] #root select {
+  background-color: #293744;
+  color: #f6f3ed;
+  border-color: #465563;
+}
+
+html[data-theme="dark"] #root input::placeholder,
+html[data-theme="dark"] #root textarea::placeholder {
+  color: #9eabb5;
+}
+
+html[data-theme="dark"] #root input[type="checkbox"],
+html[data-theme="dark"] #root input[type="radio"] {
+  accent-color: #91ae9a;
+}
+
+html[data-theme="dark"] #root :is(
+  .jobs-filters__reset,
+  .jobs-pagination button,
+  .application-filters button,
+  .notification-filters button,
+  .approval-filters button,
+  .job-moderation-filters button,
+  .manage-job-filters button
+) {
+  background-color: #293744;
+  border-color: #465563;
+  color: #c0cbd3;
+}
+
+html[data-theme="dark"] #root .jobs-pagination button.active {
+  background-color: #557b68;
+  border-color: #557b68;
+  color: #ffffff;
+}
+
+html[data-theme="dark"] #root .jobs-filters__reset:hover {
+  background-color: #344353;
+}
+
+/* =========================================
+   TABLE HEADERS
+========================================= */
+
+html[data-theme="dark"] #root :is(
+  .admin-table th,
+  .approval-table th,
+  .job-moderation-table th,
+  .admin-users-table th,
+  .applicants-table th,
+  .manage-jobs-table th,
+  .employer-jobs-table th
+) {
+  background-color: #293744;
+  border-color: #465563;
+  color: #aebbc5;
+}
+
+/* =========================================
+   DARK THEME EMPTY STATES
+========================================= */
+
+html[data-theme="dark"] #root :is(
+  .applications-empty,
+  .notifications-empty,
+  .saved-jobs-empty,
+  .manage-jobs-empty,
+  .employer-notifications-empty,
+  .approval-empty-state,
+  .job-moderation-empty,
+  .admin-users-empty
+) {
+  background-color: #202c39;
+  border-color: #3b4a57;
+}
+
+/* =========================================
+   THEME TRANSITION
+========================================= */
+
+html[data-theme="dark"] body,
+html[data-theme="dark"] #root,
+html[data-theme="dark"] #root :is(
+  .navbar,
+  .footer,
+  .dashboard-layout,
+  .dashboard-main,
+  .dashboard-sidebar
+) {
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease,
+    border-color 0.2s ease;
 }
