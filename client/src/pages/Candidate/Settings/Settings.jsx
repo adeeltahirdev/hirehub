@@ -302,7 +302,7 @@ function Settings() {
           </div>
 
           <div className="settings-theme-options">
-            {['Light', 'Dark', 'System'].map((option) => (
+            {['Light', 'Dark'].map((option) => (
               <button
                 type="button"
                 key={option}
