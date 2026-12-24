@@ -4,6 +4,7 @@ const helmet = require('helmet')
 const rateLimit = require('express-rate-limit')
 
 const errorMiddleware = require('./middleware/errorMiddleware')
+const AppError = require('./utils/AppError')
 
 const app = express()
 
@@ -34,10 +35,7 @@ app.get('/api/health', (req, res) => {
 module.exports = app
 
 app.use((req, res, next) => {
-    const error = new Error(`Route not found: ${req.originalUrl}`)
-    error.statusCode = 404
-
-    next(error)
+    next(new AppError(`Route not found: ${req.originalUrl}`, 404))
 })
 
 app.use(errorMiddleware)
